@@ -7,10 +7,9 @@ public class GunScript : MonoBehaviour
     public AudioSource gunReload;
 
     public int magSize = 7;
-    private int currAmmo = 0;
+    [SerializeField] private int currAmmo = 0;
+    public GameObject ammoPack;
 
-    public float reloadSpeed = 10f;
-    private float reloadTimer = 0f;
 
     void Start()
     {
@@ -24,31 +23,26 @@ public class GunScript : MonoBehaviour
             {
                 Instantiate(Bullet, transform.position, transform.rotation);
                 currAmmo--;
-                reloadTimer = 0f;
                 Debug.Log("Ammo: " + currAmmo);
                 gunFire.pitch = Random.Range(0.7f, 1.4f);
                 gunFire.Play();
             }
-        } 
-
-        if (currAmmo < magSize)
-        {
-            if (!Input.GetKey(KeyCode.Mouse0))
-            {
-                reloadTimer += Time.deltaTime;
-                if (reloadTimer >= reloadSpeed)
-                {
-                    currAmmo++;
-                    reloadTimer = 0f;
-                    gunReload.Play();
-                    gunReload.pitch = Random.Range(0.85f, 1.15f);
-                    Debug.Log("ammo regened " + currAmmo);
-                }
-            }
-            else
-            {
-                reloadTimer = 0f;
-            }
         }
     }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Ammo"))
+        {
+            ammoPack = other.gameObject;
+            currAmmo = magSize;
+            
+            gunReload.Play();
+            gunReload.pitch = Random.Range(0.85f, 1.15f);
+
+            Debug.Log("ammo regened " + currAmmo);
+            Destroy(ammoPack);
+        }
+    }
+
 }

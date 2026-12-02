@@ -1152,7 +1152,8 @@ MonoBehaviour:
   gunFire: {fileID: 5646447523023197248}
   gunReload: {fileID: 3004133472612462749}
   magSize: 7
-  reloadSpeed: 2
+  currAmmo: 0
+  ammoPack: {fileID: 0}
 --- !u!114 &-215647196306026760
 MonoBehaviour:
   m_ObjectHideFlags: 0
