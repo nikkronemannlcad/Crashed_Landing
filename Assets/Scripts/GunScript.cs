@@ -6,8 +6,8 @@ public class GunScript : MonoBehaviour
     public AudioSource gunFire;
     public AudioSource gunReload;
 
-    public int magSize = 7;
-    [SerializeField] private int currAmmo = 0;
+    public int magSize = 8;
+    public int currAmmo = 0;
     public GameObject ammoPack;
 
 
@@ -32,7 +32,7 @@ public class GunScript : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Ammo"))
+        if ((other.CompareTag("Ammo")) && currAmmo < 8)
         {
             ammoPack = other.gameObject;
             currAmmo = magSize;

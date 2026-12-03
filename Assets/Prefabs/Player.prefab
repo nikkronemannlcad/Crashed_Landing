@@ -1151,7 +1151,7 @@ MonoBehaviour:
   Bullet: {fileID: 2237942348391775615, guid: a9d9c79de9b0acf49819d82d7a25a456, type: 3}
   gunFire: {fileID: 5646447523023197248}
   gunReload: {fileID: 3004133472612462749}
-  magSize: 7
+  magSize: 8
   currAmmo: 0
   ammoPack: {fileID: 0}
 --- !u!114 &-215647196306026760
