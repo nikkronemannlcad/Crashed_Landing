@@ -171,7 +171,7 @@ MonoBehaviour:
   - Level1_HA
   - End Screen
   blackScreenImage: {fileID: 3767310301940050648}
-  shipPartsCollected: 2
+  shipPartsCollected: 0
 --- !u!1 &7476728985901800523
 GameObject:
   m_ObjectHideFlags: 0
