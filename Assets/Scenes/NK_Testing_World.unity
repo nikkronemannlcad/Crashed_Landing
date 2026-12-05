@@ -1277,8 +1277,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d55a6358ceac0b64a9cf2168b0cd6fc3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttackScript
-  detectionRange: 100
-  speed: 5
+  detectionRange: 10
+  speed: 2.5
 --- !u!1 &1260555969 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6527274391017873902, guid: ac4accf6720ef4142aed170cfbe27bf6, type: 3}
@@ -1335,8 +1335,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d55a6358ceac0b64a9cf2168b0cd6fc3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttackScript
-  detectionRange: 100
-  speed: 5
+  detectionRange: 10
+  speed: 2.5
 --- !u!1 &1305522433
 GameObject:
   m_ObjectHideFlags: 0
