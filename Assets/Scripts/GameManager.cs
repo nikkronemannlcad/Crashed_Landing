@@ -1,6 +1,8 @@
-using UnityEngine;
+using System.Collections;
 using System.Collections.Generic;
+using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {   
@@ -10,7 +12,8 @@ public class GameManager : MonoBehaviour
     /// </summary>
     
     public List <string> sceneNames;
-    
+    public Image blackScreenImage;
+
     //public ship parts collected manager
     public int shipPartsCollected = 0;
 
@@ -36,33 +39,61 @@ public class GameManager : MonoBehaviour
     public void LoadMenu()
     {
        Time.timeScale = 1;
-       SceneManager.LoadScene(sceneNames[0]); 
-       shipPartsCollected = 0;
+        shipPartsCollected = 0;
+        StartCoroutine(SceneLoadTimer(sceneNames[0]));
     }
 
     public void LoadHubWorld()
     {
        Time.timeScale = 1;
-       SceneManager.LoadScene(sceneNames[1]); 
-       Debug.Log("hub loaded");
+        Debug.Log("hub loaded");
+        StartCoroutine(SceneLoadTimer(sceneNames[1]));
     }
 
     public void LoadLevel1()
     {
        Time.timeScale = 1;
-       SceneManager.LoadScene(sceneNames[2]);  
-       
+        StartCoroutine(SceneLoadTimer(sceneNames[2]));
     }
 
     public void LoadEndScreen()
     {
        Time.timeScale = 1;
-       SceneManager.LoadScene(sceneNames[3]);  
-       
+        StartCoroutine(SceneLoadTimer(sceneNames[3]));
     }
     public void QuitGame()
     {
         Application.Quit();
     }
 
+    IEnumerator SceneLoadTimer(string scene)
+    {
+        float timer = 0f;
+        float duration = 1f;
+
+        while (timer < duration)
+        {
+            timer += Time.unscaledDeltaTime;
+            float lerp = timer / duration;
+
+            blackScreenImage.color = Color.Lerp(Color.clear, Color.black, lerp);
+
+            yield return null;
+        }
+
+        yield return new WaitForSecondsRealtime(0.8f);
+
+        SceneManager.LoadScene(scene);
+
+        yield return null;
+
+        timer = 0f;
+        while (timer < duration)
+        {
+            timer += Time.deltaTime;
+            blackScreenImage.color = Color.Lerp(Color.black, Color.clear, timer / duration);
+            yield return null;
+        }
+        blackScreenImage.color = Color.clear;
+    }
 }

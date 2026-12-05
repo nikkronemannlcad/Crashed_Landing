@@ -1600,8 +1600,9 @@ GameObject:
   - component: {fileID: 1498509526}
   - component: {fileID: 1498509525}
   - component: {fileID: 1498509524}
+  - component: {fileID: 1498509527}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: Teleporter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1640,7 +1641,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af016fb0bd71b4b988910cdf94a0ec4a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WarpZone
-  gm: {fileID: 8421786553613738298, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
 --- !u!4 &1498509526
 Transform:
   m_ObjectHideFlags: 0
@@ -1657,6 +1657,18 @@ Transform:
   - {fileID: 1762910727}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1498509527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1498509523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11357baf0c316554cb3849beb709ee6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIManagerCalls
 --- !u!1 &1534961841
 GameObject:
   m_ObjectHideFlags: 0

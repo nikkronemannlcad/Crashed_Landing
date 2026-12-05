@@ -9,22 +9,32 @@ public class ShipDeposit : MonoBehaviour
     /// </summary>
      
     
-    //[SerializeField] private bool thisPartCollected;
     [SerializeField] private bool inShipZone;
     public bool allPiecesCollected;
-    [SerializeField] private GameObject depositMessage;
-
-    public PopupActivator pa;
-
+    private UIManagerCalls uiCalls;
     public GameManager gm;
 
+    void Awake()
+    {
+        uiCalls = GetComponent<UIManagerCalls>();
+        gm = GetComponent<GameManager>();
+
+        if (uiCalls == null)
+        {
+            uiCalls = FindFirstObjectByType<UIManagerCalls>();
+        }
+        if (gm == null)
+        {
+            gm = FindFirstObjectByType<GameManager>();
+        }
+    }
     void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("Player") && gm.shipPartsCollected >= 2)
         {
             Debug.Log("canDeposit");
             inShipZone = true;
-            depositMessage.SetActive(true);
+            uiCalls.LoadEndScreen();
         } 
         else if (other.gameObject.CompareTag("Player"))
         {
@@ -35,7 +45,6 @@ public class ShipDeposit : MonoBehaviour
     void OnTriggerExit(Collider other)
     {
         inShipZone = false;
-        depositMessage.SetActive(false);
     }
     void Update()
     {
@@ -47,7 +56,7 @@ public class ShipDeposit : MonoBehaviour
             //for now bc we only need one ship part for the demo at minimum I am placing the win bool here
             //we are probably going to change what the win bool is but no matter what its going to trigger the win screen
             allPiecesCollected = true;
-            pa.isOpen = true;
+            uiCalls.LoadHubWorld();
         }
     }
 }

@@ -788,6 +788,74 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1205568951}
   m_CullTransparentMesh: 1
+--- !u!1001 &1565962075
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1201.552
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.00001
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4853.7227
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1349048503268560356, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4531631913985370608, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+      propertyPath: m_Name
+      value: GameManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+--- !u!114 &1762832074 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7819700770173676191, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
+  m_PrefabInstance: {fileID: 1565962075}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11357baf0c316554cb3849beb709ee6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIManagerCalls
 --- !u!1 &1771669099
 GameObject:
   m_ObjectHideFlags: 0
@@ -884,8 +952,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8421786553613738298, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+      - m_Target: {fileID: 1762832074}
+        m_TargetAssemblyTypeName: UIManagerCalls, Assembly-CSharp
         m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
@@ -1157,8 +1225,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8421786553613738298, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+      - m_Target: {fileID: 1762832074}
+        m_TargetAssemblyTypeName: UIManagerCalls, Assembly-CSharp
         m_MethodName: LoadHubWorld
         m_Mode: 1
         m_Arguments:
@@ -1215,3 +1283,4 @@ SceneRoots:
   - {fileID: 1937917192}
   - {fileID: 547426597}
   - {fileID: 886925840}
+  - {fileID: 1565962075}
