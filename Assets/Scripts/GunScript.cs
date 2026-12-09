@@ -6,8 +6,8 @@ public class GunScript : MonoBehaviour
     public AudioSource gunFire;
     public AudioSource gunReload;
 
-    public int magSize = 8;
-    public int currAmmo = 0;
+    public int magSize = 5;
+    public int currAmmo = 5;
     public GameObject ammoPack;
 
 
@@ -18,7 +18,7 @@ public class GunScript : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Mouse0)) {;
+        if (Input.GetKeyDown(KeyCode.Mouse0)) {
             if (currAmmo > 0)
             {
                 Instantiate(Bullet, transform.position, transform.rotation);
@@ -32,7 +32,7 @@ public class GunScript : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        if ((other.CompareTag("Ammo")) && currAmmo < 8)
+        if ((other.CompareTag("Ammo")) && currAmmo < magSize)
         {
             ammoPack = other.gameObject;
             currAmmo = magSize;

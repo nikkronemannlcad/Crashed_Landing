@@ -5,42 +5,54 @@ using TMPro;
 
 public class PlayerHealthScript : MonoBehaviour
 {
-    public int playerHitPoints = 0;
+    public int playerHitPoints = 3;
 
-    //hi nik sorry making ur int public so i can access it in the EndGameController :P -AD
-    //also perchance delete this and write a full comment on this script for points >:D -AD
+    [SerializeField] private Image heartIcon1;
+    [SerializeField] private Image heartIcon2;
+    [SerializeField] private Image heartIcon3;
 
-    //also adding temp health display so i can test it -AD
+    [SerializeField] private Sprite HeartFull;
+    [SerializeField] private Sprite HeartEmpty;
 
-    public TextMeshProUGUI healthDisplay;
-
-    private GameObject spawnpoint;
     private void Start()
     {
         playerHitPoints = 3;
-        spawnpoint = GameObject.FindGameObjectWithTag("SpawnPoint");
     }
     private void Update()
     {
-        if (playerHitPoints <= 0)
+        switch (playerHitPoints)
         {
-            Respawn();
-        }
+            case 0:
+                heartIcon1.sprite = HeartEmpty;
+                heartIcon2.sprite = HeartEmpty;
+                heartIcon3.sprite = HeartEmpty;
+                break;
+            case 1:
+                heartIcon1.sprite = HeartFull;
+                heartIcon2.sprite = HeartEmpty;
+                heartIcon3.sprite = HeartEmpty;
+                break;
+            case 2:
+                heartIcon1.sprite = HeartFull;
+                heartIcon2.sprite = HeartFull;
+                heartIcon3.sprite = HeartEmpty;
+                break;
+            case 3:
+                heartIcon1.sprite = HeartFull;
+                heartIcon2.sprite = HeartFull;
+                heartIcon3.sprite = HeartFull;
+                break;
 
-        //health check:
-        healthDisplay.text = playerHitPoints.ToString();
+        }
     }
+
+    //Add Iframes to this please!
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Enemy"))
         {
             TakeDamage(1);
         }
-    }
-
-    private void Respawn()
-    {
-        //ADD LOGIC
     }
 
     public void TakeDamage(int damage)

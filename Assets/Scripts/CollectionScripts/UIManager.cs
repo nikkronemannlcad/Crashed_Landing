@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour
 {
@@ -8,19 +9,110 @@ public class UIManager : MonoBehaviour
     /// </summary>
      
     public GameManager gm;
+    public GunScript gs;
     [SerializeField] private GameObject sp1Inventory;
     [SerializeField] private GameObject sp2Inventory;
+
+    [SerializeField] private Image ammoBar1;
+    [SerializeField] private Image ammoBar2;
+    [SerializeField] private Image ammoBar3;
+    [SerializeField] private Image ammoBar4;
+    [SerializeField] private Image ammoBar5;
+
+    [SerializeField] private Sprite ammoBarFull;
+    [SerializeField] private Sprite ammoBarEmpty;
+
+    private int ammocount;
+
+    private void Start()
+    {
+        if (gs == null)
+        {
+            gs = FindFirstObjectByType<GunScript>();
+        }
+        if (gm == null)
+        {
+            gm = FindFirstObjectByType<GameManager>();
+        }
+    }
+
     void Update()
     {
-        if (gm.shipPartsCollected == 1)
+        ammocount = gs.currAmmo;
+
+        if (gm != null)
         {
-            sp1Inventory.SetActive(true);
+            if (gm.shipPartsCollected == 1)
+            {
+                sp1Inventory.SetActive(true);
+            }
+
+            if (gm.shipPartsCollected == 2)
+            {
+                sp2Inventory.SetActive(true);
+                sp1Inventory.SetActive(true);
+            }
+        }
+        if (gs == null)
+        {
+            gs = FindFirstObjectByType<GunScript>();
+            return;
+        }
+        if (gm == null)
+        {
+            gm = FindFirstObjectByType<GameManager>();
         }
 
-        if (gm.shipPartsCollected == 2)
+        switch (ammocount)
         {
-            sp2Inventory.SetActive(true);
-            sp1Inventory.SetActive(true);
+            case 0:
+                ammoBar1.sprite = ammoBarEmpty;
+                ammoBar2.sprite = ammoBarEmpty;
+                ammoBar3.sprite = ammoBarEmpty;
+                ammoBar4.sprite = ammoBarEmpty;
+                ammoBar5.sprite = ammoBarEmpty;
+                break;
+
+            case 1:
+                ammoBar1.sprite = ammoBarFull;
+                ammoBar2.sprite = ammoBarEmpty;
+                ammoBar3.sprite = ammoBarEmpty;
+                ammoBar4.sprite = ammoBarEmpty;
+                ammoBar5.sprite = ammoBarEmpty;
+                break;
+
+            case 2:
+                ammoBar1.sprite = ammoBarFull;
+                ammoBar2.sprite = ammoBarFull;
+                ammoBar3.sprite = ammoBarEmpty;
+                ammoBar4.sprite = ammoBarEmpty;
+                ammoBar5.sprite = ammoBarEmpty;
+                break;
+
+            case 3:
+                ammoBar1.sprite = ammoBarFull;
+                ammoBar2.sprite = ammoBarFull;
+                ammoBar3.sprite = ammoBarFull;
+                ammoBar4.sprite = ammoBarEmpty;
+                ammoBar5.sprite = ammoBarEmpty;
+                break;
+
+            case 4:
+                ammoBar1.sprite = ammoBarFull;
+                ammoBar2.sprite = ammoBarFull;
+                ammoBar3.sprite = ammoBarFull;
+                ammoBar4.sprite = ammoBarFull;
+                ammoBar5.sprite = ammoBarEmpty;
+                break;
+
+            case 5:
+                ammoBar1.sprite = ammoBarFull;
+                ammoBar2.sprite = ammoBarFull;
+                ammoBar3.sprite = ammoBarFull;
+                ammoBar4.sprite = ammoBarFull;
+                ammoBar5.sprite = ammoBarFull;
+                break;
+
         }
 
         //this if statement will be duped per item collected 
