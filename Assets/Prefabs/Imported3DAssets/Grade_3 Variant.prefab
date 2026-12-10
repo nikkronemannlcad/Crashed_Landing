@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4301874164027523990
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.099998
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.3499985
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4637320804493157373, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5409036591541238087, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_Name
+      value: Grade_3 Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5409036591541238087, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5769179769413834898, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 73a5e2866811a41e599b23c93d403715, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5409036591541238087, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3274656890964385957}
+  m_SourcePrefab: {fileID: 100100000, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+--- !u!1 &8116491334521273041 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5409036591541238087, guid: f91b05dfee86c3b40885a83cd3c5e816, type: 3}
+  m_PrefabInstance: {fileID: 4301874164027523990}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &3274656890964385957
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8116491334521273041}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2326378467197888968, guid: 7a3a62856faef2c409ac83f5c6d24203, type: 3}
