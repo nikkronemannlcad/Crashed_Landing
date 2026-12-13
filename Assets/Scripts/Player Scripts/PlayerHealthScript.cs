@@ -14,12 +14,19 @@ public class PlayerHealthScript : MonoBehaviour
     [SerializeField] private Sprite HeartFull;
     [SerializeField] private Sprite HeartEmpty;
 
+    private float iFrames = 0f;
+    [SerializeField] private float IframeDur = 3f;
+
     private void Start()
     {
         playerHitPoints = 3;
     }
     private void Update()
     {
+        if (iFrames > 0f)
+        {
+            iFrames -= Time.deltaTime;
+        }
         switch (playerHitPoints)
         {
             case 0:
@@ -46,7 +53,6 @@ public class PlayerHealthScript : MonoBehaviour
         }
     }
 
-    //Add Iframes to this please!
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Enemy"))
@@ -57,8 +63,25 @@ public class PlayerHealthScript : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        //ADD IFRAME LOGIC
+        if (iFrames > 0f)
+        {
+            return;
+        }
+
+        iFrames = IframeDur;
+
+        //Add only as stretch goal, I dont want to waste a ton of time on a push away if it dosent really change much about the gameplay as a whole,
+        //I just want to give players I-frames so they dont automatically die when an enemy touches them.
+        //if (attacker != null)
+        //{
+        //    PushAway();
+        //}
         playerHitPoints -= damage;
-        //made it public so enemy collision script can access it 
+
+    }
+
+    public void PushAway()
+    {
+        //Stretch Goal if we can get to it we can get to it.
     }
 }
