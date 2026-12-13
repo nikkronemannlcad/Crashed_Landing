@@ -77,8 +77,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShipDeposit
   inShipZone: 0
   allPiecesCollected: 0
-  depositMessage: {fileID: 0}
-  ip: {fileID: 0}
+  gm: {fileID: 0}
 --- !u!1 &4702483800410068836
 GameObject:
   m_ObjectHideFlags: 0
@@ -108,7 +107,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.16589098, y: -0, z: -0, w: 0.9861441}
   m_LocalPosition: {x: 80.6, y: -7.8, z: 42.9}
-  m_LocalScale: {x: 13.96, y: 20, z: 12.764222}
+  m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5340534799063734369}
@@ -121,7 +120,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4702483800410068836}
-  m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: 8410178881168839182, guid: 153cbf34512cc7c419166962d66756d5, type: 3}
 --- !u!23 &2894928234360160329
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -147,7 +146,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 73a5e2866811a41e599b23c93d403715, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
