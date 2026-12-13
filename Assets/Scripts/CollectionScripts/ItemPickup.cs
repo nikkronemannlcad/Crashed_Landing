@@ -7,7 +7,6 @@ public class ItemPickup : MonoBehaviour
     /// This collection bool will be used by UI to trigger when that item should show up in their inventory
     /// </summary> 
     
-    public GameManager gm;
     [SerializeField] private GameObject thisShipPart;
 
     void OnTriggerEnter(Collider other)
@@ -17,11 +16,11 @@ public class ItemPickup : MonoBehaviour
             if (gameObject.name == "ShipPartGear")
             {
                 Debug.Log("got the gear");
-                gm.firstShipPart = true;
+                GameManager.instance.firstShipPart = true;
             } else if (gameObject.name == "ShipPartEngine")
             {
                 Debug.Log("you got the Engine Piece");
-                gm.secondShipPart = true;
+                GameManager.instance.secondShipPart = true;
             }
                 thisShipPart.SetActive(false);
         }

@@ -13041,7 +13041,7 @@ Transform:
   m_GameObject: {fileID: 7111529968147169262}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.25, y: 17.92, z: 119.18}
+  m_LocalPosition: {x: 8.59, y: 16.72, z: 116.29}
   m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -13087,7 +13087,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 821485314261290462, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
       propertyPath: m_Name
-      value: Ship Part Engine
+      value: ShipPartEngine
       objectReference: {fileID: 0}
     - target: {fileID: 2552226245016607532, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -13149,20 +13149,32 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8603587593841067437, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8603587593841067437, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8603587593841067437, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 821485314261290462, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 5218647165139363983}
+      addedObject: {fileID: 5218647165139363989}
   m_SourcePrefab: {fileID: 100100000, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
 --- !u!1 &5218647165139363982 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 821485314261290462, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
   m_PrefabInstance: {fileID: 5218647165139363981}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5218647165139363983
+--- !u!114 &5218647165139363989
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -13171,9 +13183,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 5218647165139363982}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7c5a70df17678c8409127bf8e4bbc92d, type: 3}
+  m_Script: {fileID: 11500000, guid: a5342e2eed4e8184fb4e5f69a96a3a40, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShipPartRotater
+  m_EditorClassIdentifier: Assembly-CSharp::ShipPartRotater2
 --- !u!1001 &6487412289010316598
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13264,7 +13276,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8106980640177288925, guid: 85ed1c40b83aa4e9699fa6f198ad5738, type: 3}
       propertyPath: m_Name
-      value: Ship Part
+      value: ShipPartGear
       objectReference: {fileID: 0}
     - target: {fileID: 8606083881670628144, guid: 85ed1c40b83aa4e9699fa6f198ad5738, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -13293,8 +13305,8 @@ GameObject:
   - component: {fileID: 1693686374453314346}
   - component: {fileID: 3543155139966233205}
   - component: {fileID: 4553818878870989529}
-  - component: {fileID: 7111529968147169263}
   - component: {fileID: 7111529968147169264}
+  - component: {fileID: 7111529968147169265}
   m_Layer: 0
   m_Name: ShipWarpZone
   m_TagString: Untagged
@@ -13302,18 +13314,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &7111529968147169263
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7111529968147169262}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 291349c35a9a35d41bdb28acd9e45ce8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WarpZoneLevel1
 --- !u!114 &7111529968147169264
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13326,6 +13326,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11357baf0c316554cb3849beb709ee6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManagerCalls
+--- !u!114 &7111529968147169265
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7111529968147169262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9243de33c7e28d84fb1bd6e7190ffc69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TeleportToHub
 --- !u!1001 &8105928124375322156
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13340,15 +13352,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7378074767588213031, guid: 3b05117f2f4a4438d853d938c1b381e8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.59199977
+      value: -0.028
       objectReference: {fileID: 0}
     - target: {fileID: 7378074767588213031, guid: 3b05117f2f4a4438d853d938c1b381e8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.409
+      value: -0.506
       objectReference: {fileID: 0}
     - target: {fileID: 7378074767588213031, guid: 3b05117f2f4a4438d853d938c1b381e8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.57600117
+      value: 0.009
       objectReference: {fileID: 0}
     - target: {fileID: 7378074767588213031, guid: 3b05117f2f4a4438d853d938c1b381e8, type: 3}
       propertyPath: m_LocalRotation.w

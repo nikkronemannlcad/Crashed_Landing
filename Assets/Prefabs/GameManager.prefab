@@ -168,10 +168,10 @@ MonoBehaviour:
   sceneNames:
   - Title Screen
   - HubWorld
-  - Level1_HA
+  - Level1
   - End Screen
   blackScreenImage: {fileID: 3767310301940050648}
-  shipPartsCollected: 0
+  allPartsCollected: 0
   firstShipPart: 0
   secondShipPart: 0
 --- !u!1 &7476728985901800523

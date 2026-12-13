@@ -15,26 +15,35 @@ public class GameManager : MonoBehaviour
     public Image blackScreenImage;
 
     //public ship parts collected manager
-    public int shipPartsCollected = 0;
+    public bool allPartsCollected = false;
     public bool firstShipPart = false;
     public bool secondShipPart = false;
 
     public static GameManager instance;
     void Awake()
     {
-        firstShipPart = false;
-        secondShipPart = false;
+
         if (instance == null)
         {
             instance = this;
+            allPartsCollected = false;
+            firstShipPart = false;
+            secondShipPart = false;
             Time.timeScale = 1f;
+            DontDestroyOnLoad(gameObject);
         }
         else if (instance != this)
         {
             Destroy(gameObject);
-            return;
         }
-        DontDestroyOnLoad(this);
+    }
+
+    private void Update()
+    {
+        if (firstShipPart == true && secondShipPart == true)
+        {
+            allPartsCollected = true;
+        }
     }
 
     //seperating each level into its own function to call for now...may keep depending on long run use
@@ -42,7 +51,6 @@ public class GameManager : MonoBehaviour
     public void LoadMenu()
     {
        Time.timeScale = 1;
-        shipPartsCollected = 0;
         StartCoroutine(SceneLoadTimer(sceneNames[0]));
     }
 

@@ -9,37 +9,15 @@ public class ShipDeposit : MonoBehaviour
     /// </summary>
      
     
-    [SerializeField] private bool inShipZone;
-    public bool allPiecesCollected;
-    private UIManagerCalls uiCalls;
-    public GameManager gm;
+    private bool inShipZone;
 
-    void Awake()
-    {
-        uiCalls = GetComponent<UIManagerCalls>();
-        gm = GetComponent<GameManager>();
-
-        if (uiCalls == null)
-        {
-            uiCalls = FindFirstObjectByType<UIManagerCalls>();
-        }
-        if (gm == null)
-        {
-            gm = FindFirstObjectByType<GameManager>();
-        }
-    }
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Player") && gm.shipPartsCollected >= 2)
+        if (other.gameObject.CompareTag("Player"))
         {
             Debug.Log("canDeposit");
             inShipZone = true;
-            uiCalls.LoadEndScreen();
         } 
-        else if (other.gameObject.CompareTag("Player"))
-        {
-            inShipZone = true;
-        }
     }
 
     void OnTriggerExit(Collider other)
@@ -48,15 +26,10 @@ public class ShipDeposit : MonoBehaviour
     }
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) && gm.shipPartsCollected >= 2 && inShipZone)
+        if (Input.GetKeyDown(KeyCode.E) && GameManager.instance.allPartsCollected == true && inShipZone)
         {
-            Debug.Log("dropped the item");
-
-            //THIS WILL NOT BE HERE FOR FINAL
-            //for now bc we only need one ship part for the demo at minimum I am placing the win bool here
-            //we are probably going to change what the win bool is but no matter what its going to trigger the win screen
-            allPiecesCollected = true;
-            uiCalls.LoadHubWorld();
+            Debug.Log("dropped off the items");
+            GameManager.instance.LoadEndScreen();
         }
     }
 }

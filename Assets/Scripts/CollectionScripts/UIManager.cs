@@ -8,7 +8,6 @@ public class UIManager : MonoBehaviour
     /// For now, the UI manager is for displaying if a ship part has been collected and checks against the item pickup script to display the correct UI image
     /// </summary>
      
-    public GameManager gm;
     public GunScript gs;
     [SerializeField] private Image sp1Inventory;
     [SerializeField] private Image sp2Inventory;
@@ -33,10 +32,6 @@ public class UIManager : MonoBehaviour
         {
             gs = FindFirstObjectByType<GunScript>();
         }
-        if (gm == null)
-        {
-            gm = FindFirstObjectByType<GameManager>();
-        }
     }
 
     void Update()
@@ -46,34 +41,30 @@ public class UIManager : MonoBehaviour
             gs = FindFirstObjectByType<GunScript>();
             return;
         }
-        if (gm == null)
-        {
-            gm = FindFirstObjectByType<GameManager>();
-        }
         ammocount = gs.currAmmo;
 
-        if (gm != null)
+        if (GameManager.instance != null)
         {
-            if (gm.firstShipPart == false && gm.secondShipPart == false)
+            if (GameManager.instance.firstShipPart == false && GameManager.instance.secondShipPart == false)
             {
                 sp1Inventory.enabled = false;
                 sp2Inventory.enabled = false;
             }
-            if (gm.firstShipPart == true && gm.secondShipPart == false)
+            if (GameManager.instance.firstShipPart == true && GameManager.instance.secondShipPart == false)
             {
                 sp1Inventory.enabled = true;
                 sp1Inventory.sprite = gear;
 
                 sp2Inventory.enabled = false;
                 sp2Inventory.sprite = null;
-            } else if (gm.firstShipPart == false && gm.secondShipPart == true)
+            } else if (GameManager.instance.firstShipPart == false && GameManager.instance.secondShipPart == true)
             {
                 sp1Inventory.enabled = true;
                 sp1Inventory.sprite = enginePiece;
 
                 sp2Inventory.enabled = false;
                 sp2Inventory.sprite = null;
-            } else if (gm.firstShipPart == true && gm.secondShipPart == true)
+            } else if (GameManager.instance.firstShipPart == true && GameManager.instance.secondShipPart == true)
             {
                 sp1Inventory.enabled = true;
                 sp1Inventory.sprite = gear;

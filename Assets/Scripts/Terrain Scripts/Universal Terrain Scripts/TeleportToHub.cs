@@ -4,18 +4,22 @@ using UnityEngine.SceneManagement;
 public class TeleportToHub : MonoBehaviour
 {
     private bool playerInRange;
+    
 
     public void Update()
     {
-        if (playerInRange && Input.GetKeyDown(KeyCode.E))
+        if (GameManager.instance == null) return;
+
+        if (Input.GetKeyDown(KeyCode.E) && playerInRange && GameManager.instance.allPartsCollected)
         {
             Interact();
         }
     }
 
+
     private void Interact()
     {
-        //SceneManager.LoadScene("Hub"); Hub Not Added Yet
+        GameManager.instance.LoadHubWorld();
         Debug.Log("Player has moved onto the Hub Level");
 
     }
