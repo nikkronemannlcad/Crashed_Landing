@@ -2958,6 +2958,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 426021291909894582, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: gear
+      value: 
+      objectReference: {fileID: -5931954393667989055, guid: 13eb0f3ccfeb14448af93201bbe8b35a, type: 3}
+    - target: {fileID: 426021291909894582, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: enginePiece
+      value: 
+      objectReference: {fileID: 2328075824832853327, guid: 8c989588250e4b442a2226a063358ed5, type: 3}
+    - target: {fileID: 426021291909894582, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: sp1Inventory
+      value: 
+      objectReference: {fileID: 517421464}
+    - target: {fileID: 426021291909894582, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: sp2Inventory
+      value: 
+      objectReference: {fileID: 517421463}
+    - target: {fileID: 860867352373090843, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6481711199155946548, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
       propertyPath: m_Name
       value: Temp UI
@@ -3002,11 +3022,37 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7879996913621281281, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+--- !u!114 &517421463 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1931569844077272841, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+  m_PrefabInstance: {fileID: 517421462}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &517421464 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3598505176044557792, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+  m_PrefabInstance: {fileID: 517421462}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &551967328
 GameObject:
   m_ObjectHideFlags: 0
@@ -19436,7 +19482,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 821485314261290462, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
       propertyPath: m_Name
-      value: Ship Part Engine
+      value: ShipPartEngine
       objectReference: {fileID: 0}
     - target: {fileID: 2552226245016607532, guid: 6cbb27eec41f548429e4ca9b20aee655, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -19613,7 +19659,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8106980640177288925, guid: 85ed1c40b83aa4e9699fa6f198ad5738, type: 3}
       propertyPath: m_Name
-      value: Ship Part
+      value: ShipPartGear
       objectReference: {fileID: 0}
     - target: {fileID: 8606083881670628144, guid: 85ed1c40b83aa4e9699fa6f198ad5738, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

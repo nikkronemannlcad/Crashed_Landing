@@ -4964,7 +4964,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9fe5afe70d61540e399c84ff48116066, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
-  gm: {fileID: 0}
+  gm: {fileID: 8421786553613738298, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
   thisShipPart: {fileID: 8106980640177288925}
 --- !u!1 &8476844390668959516
 GameObject:

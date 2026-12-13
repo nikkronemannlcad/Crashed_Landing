@@ -10,8 +10,11 @@ public class UIManager : MonoBehaviour
      
     public GameManager gm;
     public GunScript gs;
-    [SerializeField] private GameObject sp1Inventory;
-    [SerializeField] private GameObject sp2Inventory;
+    [SerializeField] private Image sp1Inventory;
+    [SerializeField] private Image sp2Inventory;
+
+    [SerializeField] private Sprite gear;
+    [SerializeField] private Sprite enginePiece;
 
     [SerializeField] private Image ammoBar1;
     [SerializeField] private Image ammoBar2;
@@ -38,21 +41,6 @@ public class UIManager : MonoBehaviour
 
     void Update()
     {
-        ammocount = gs.currAmmo;
-
-        if (gm != null)
-        {
-            if (gm.shipPartsCollected == 1)
-            {
-                sp1Inventory.SetActive(true);
-            }
-
-            if (gm.shipPartsCollected == 2)
-            {
-                sp2Inventory.SetActive(true);
-                sp1Inventory.SetActive(true);
-            }
-        }
         if (gs == null)
         {
             gs = FindFirstObjectByType<GunScript>();
@@ -62,7 +50,42 @@ public class UIManager : MonoBehaviour
         {
             gm = FindFirstObjectByType<GameManager>();
         }
+        ammocount = gs.currAmmo;
 
+        if (gm != null)
+        {
+            if (gm.firstShipPart == false && gm.secondShipPart == false)
+            {
+                sp1Inventory.enabled = false;
+                sp2Inventory.enabled = false;
+            }
+            if (gm.firstShipPart == true && gm.secondShipPart == false)
+            {
+                sp1Inventory.enabled = true;
+                sp1Inventory.sprite = gear;
+
+                sp2Inventory.enabled = false;
+                sp2Inventory.sprite = null;
+            } else if (gm.firstShipPart == false && gm.secondShipPart == true)
+            {
+                sp1Inventory.enabled = true;
+                sp1Inventory.sprite = enginePiece;
+
+                sp2Inventory.enabled = false;
+                sp2Inventory.sprite = null;
+            } else if (gm.firstShipPart == true && gm.secondShipPart == true)
+            {
+                sp1Inventory.enabled = true;
+                sp1Inventory.sprite = gear;
+
+                sp2Inventory.enabled = true;
+                sp2Inventory.sprite = enginePiece;
+            } else
+            {
+                sp1Inventory.enabled = false;
+                sp2Inventory.enabled = false;
+            }
+        }
         switch (ammocount)
         {
             case 0:

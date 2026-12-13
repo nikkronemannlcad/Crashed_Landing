@@ -16,12 +16,14 @@ public class GameManager : MonoBehaviour
 
     //public ship parts collected manager
     public int shipPartsCollected = 0;
-
+    public bool firstShipPart = false;
+    public bool secondShipPart = false;
 
     public static GameManager instance;
     void Awake()
     {
-        shipPartsCollected = 0;
+        firstShipPart = false;
+        secondShipPart = false;
         if (instance == null)
         {
             instance = this;

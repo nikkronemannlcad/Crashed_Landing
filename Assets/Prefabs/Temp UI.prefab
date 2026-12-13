@@ -198,7 +198,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7590351148051542291
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1213,8 +1213,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   gm: {fileID: 8421786553613738298, guid: 6a767d8dfcba6427f81eb979e0b0da98, type: 3}
   gs: {fileID: 0}
-  sp1Inventory: {fileID: 860867352373090843}
-  sp2Inventory: {fileID: 7879996913621281281}
+  sp1Inventory: {fileID: 3598505176044557792}
+  sp2Inventory: {fileID: 1931569844077272841}
+  gear: {fileID: -5931954393667989055, guid: 13eb0f3ccfeb14448af93201bbe8b35a, type: 3}
+  enginePiece: {fileID: 2328075824832853327, guid: 8c989588250e4b442a2226a063358ed5, type: 3}
   ammoBar1: {fileID: 6255967529941295856}
   ammoBar2: {fileID: 3589545292508152070}
   ammoBar3: {fileID: 794628964459597916}
@@ -1473,7 +1475,7 @@ GameObject:
   m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &5907359601633284808
 RectTransform:
   m_ObjectHideFlags: 0

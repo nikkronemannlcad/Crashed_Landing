@@ -172,6 +172,8 @@ MonoBehaviour:
   - End Screen
   blackScreenImage: {fileID: 3767310301940050648}
   shipPartsCollected: 0
+  firstShipPart: 0
+  secondShipPart: 0
 --- !u!1 &7476728985901800523
 GameObject:
   m_ObjectHideFlags: 0

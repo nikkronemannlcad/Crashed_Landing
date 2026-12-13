@@ -14,11 +14,16 @@ public class ItemPickup : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            Debug.Log("got the item");
-            gm.shipPartsCollected++;
-            //will probably put this variable in a game manager object bc 
-            //for now, it lives within item pickup 
-            thisShipPart.SetActive(false);
+            if (gameObject.name == "ShipPartGear")
+            {
+                Debug.Log("got the gear");
+                gm.firstShipPart = true;
+            } else if (gameObject.name == "ShipPartEngine")
+            {
+                Debug.Log("you got the Engine Piece");
+                gm.secondShipPart = true;
+            }
+                thisShipPart.SetActive(false);
         }
     }
 }
