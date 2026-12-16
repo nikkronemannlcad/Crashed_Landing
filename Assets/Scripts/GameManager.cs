@@ -1,3 +1,4 @@
+using NUnit.Framework;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -72,6 +73,12 @@ public class GameManager : MonoBehaviour
        Time.timeScale = 1;
         StartCoroutine(SceneLoadTimer(sceneNames[3]));
     }
+
+    public void ReloadCurrentScene()
+    {
+        Time.timeScale = 1;
+        StartCoroutine(SceneLoadTimer(SceneManager.GetActiveScene().name));
+    }
     public void QuitGame()
     {
         Application.Quit();
@@ -101,7 +108,7 @@ public class GameManager : MonoBehaviour
         timer = 0f;
         while (timer < duration)
         {
-            timer += Time.deltaTime;
+            timer += Time.unscaledDeltaTime;
             blackScreenImage.color = Color.Lerp(Color.black, Color.clear, timer / duration);
             yield return null;
         }

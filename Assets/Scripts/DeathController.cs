@@ -7,16 +7,12 @@ public class DeathController : MonoBehaviour
     /// This script will be on the player and control when they die!
     /// </summary>
     public PlayerHealthScript phs;
-    private Scene thisScene;
-    private string thisSceneName;
     [SerializeField] private GameObject loseScreen;
     private GameObject player;
     private GameObject playerCamera;
 
     private void Start()
     {
-        thisScene = SceneManager.GetActiveScene();
-        thisSceneName = thisScene.name;
         player = GameObject.FindGameObjectWithTag("Player");
         playerCamera = GameObject.FindGameObjectWithTag("MainCamera");
     }
@@ -36,14 +32,13 @@ public class DeathController : MonoBehaviour
 
     public void Retry()
     {
-        SceneManager.LoadScene(thisSceneName);
-        Time.timeScale = 1.0f;
+        GameManager.instance.ReloadCurrentScene();
         Destroy(player);
         Debug.Log("Retry Button Pressed");
     }
     public void Quit()
     {
-        Application.Quit();
+        GameManager.instance.QuitGame();
         Debug.Log("Quit Button Pressed");
     }
 }

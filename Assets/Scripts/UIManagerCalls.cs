@@ -5,22 +5,27 @@ public class UIManagerCalls : MonoBehaviour
  
     public void LoadMenu() 
     {
-        GameManager.instance.LoadMenu(); 
+        GameManager.instance.LoadMenu();
+        Time.timeScale = 1;
     }
     public void LoadHubWorld() 
     {
-        GameManager.instance.LoadHubWorld(); 
+        GameManager.instance.LoadHubWorld();
+        Time.timeScale = 1;
     }
     public void LoadLevel1() 
     {
-        GameManager.instance.LoadLevel1(); 
+        GameManager.instance.LoadLevel1();
+        Time.timeScale = 1;
     }
     public void LoadEndScreen() 
     {
-        GameManager.instance.LoadEndScreen(); 
+        GameManager.instance.LoadEndScreen();
+        Time.timeScale = 1;
     }
     public void QuitGame() 
     {
         GameManager.instance.QuitGame();
+        Time.timeScale = 1;
     }
 }
