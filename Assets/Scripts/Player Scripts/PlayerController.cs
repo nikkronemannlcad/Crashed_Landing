@@ -52,7 +52,7 @@ public class PlayerController : MonoBehaviour
 
         if (characterController.isGrounded && jumpVelocity < 0)
         {
-            jumpVelocity = -2f;
+            jumpVelocity = -3f;
         }
         
         if (jumpPressed && characterController.isGrounded) {
