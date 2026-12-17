@@ -49,6 +49,11 @@ public class PlayerController : MonoBehaviour
         float currentDirectionalSpeed = input.z < 0 ? backMoveSpeed : speed;
         Vector3 move = new Vector3(input.x * sideMoveSpeed, 0, input.z * currentDirectionalSpeed);
         move = transform.TransformDirection(move);
+
+        if (characterController.isGrounded && jumpVelocity < 0)
+        {
+            jumpVelocity = -2f;
+        }
         
         if (jumpPressed && characterController.isGrounded) {
             jumpVelocity = Mathf.Sqrt(jumpHeight * -gravity);
