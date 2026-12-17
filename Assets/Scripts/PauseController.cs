@@ -11,6 +11,10 @@ public class PauseController : MonoBehaviour
         {
             Pause();
         }
+        if (Input.GetKeyDown(KeyCode.Escape) && isActive == true)
+        {
+            Resume();
+        }
     }
 
     private void OnApplicationFocus(bool focus)
@@ -23,6 +27,7 @@ public class PauseController : MonoBehaviour
 
     public void Pause()
     {
+        isActive = true;
         pauseScreen.SetActive(true);
         Time.timeScale = 0.0f;
 
