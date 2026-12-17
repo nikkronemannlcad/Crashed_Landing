@@ -50,7 +50,7 @@ public class UIManager : MonoBehaviour
                 sp1Inventory.enabled = false;
                 sp2Inventory.enabled = false;
             }
-            if (GameManager.instance.firstShipPart == true && GameManager.instance.secondShipPart == false)
+            else if (GameManager.instance.firstShipPart == true && GameManager.instance.secondShipPart == false)
             {
                 sp1Inventory.enabled = true;
                 sp1Inventory.sprite = gear;

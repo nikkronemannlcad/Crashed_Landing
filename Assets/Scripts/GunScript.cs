@@ -18,7 +18,7 @@ public class GunScript : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Mouse0)) {
+        if (Input.GetKeyDown(KeyCode.Mouse0) && Time.timeScale != 0) {
             if (currAmmo > 0)
             {
                 Instantiate(Bullet, transform.position, transform.rotation);
