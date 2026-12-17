@@ -11,6 +11,7 @@ TagManager:
   - FirstPartUI
   - SecondPartUI
   - Ammo
+  - warpZone
   layers:
   - Default
   - TransparentFX

@@ -52,7 +52,12 @@ public class GameManager : MonoBehaviour
     public void LoadMenu()
     {
        Time.timeScale = 1;
-        StartCoroutine(SceneLoadTimer(sceneNames[0]));
+       StartCoroutine(SceneLoadTimer(sceneNames[0]));
+
+        //resets all progress
+        allPartsCollected = false;
+        firstShipPart = false;
+        secondShipPart = false;
     }
 
     public void LoadHubWorld()
@@ -65,13 +70,18 @@ public class GameManager : MonoBehaviour
     public void LoadLevel1()
     {
        Time.timeScale = 1;
-        StartCoroutine(SceneLoadTimer(sceneNames[2]));
+       StartCoroutine(SceneLoadTimer(sceneNames[2]));
     }
 
     public void LoadEndScreen()
     {
        Time.timeScale = 1;
         StartCoroutine(SceneLoadTimer(sceneNames[3]));
+
+        //resets all progress
+        allPartsCollected = false;
+        firstShipPart = false;
+        secondShipPart = false;
     }
 
     public void ReloadCurrentScene()

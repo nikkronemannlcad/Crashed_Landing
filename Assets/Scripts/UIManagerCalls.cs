@@ -1,7 +1,10 @@
 using UnityEngine;
 
 public class UIManagerCalls : MonoBehaviour
-{
+{   
+    /// <summary>
+    /// script that calls from the instantiated game manager
+    /// </summary>
  
     public void LoadMenu() 
     {
