@@ -32,11 +32,10 @@ public class BulletSCript : MonoBehaviour
         {
             enemy = other.gameObject;
 
-            AudioSource.PlayClipAtPoint(enemyDeath, enemy.transform.position);
+            AudioSource.PlayClipAtPoint(enemyDeath, enemy.transform.position, 1f);
 
             Destroy(enemy);
             Destroy(gameObject);
-
         }
     }
 }

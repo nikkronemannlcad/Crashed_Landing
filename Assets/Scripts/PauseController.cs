@@ -9,12 +9,25 @@ public class PauseController : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Escape) && isActive != true)
         {
-            pauseScreen.SetActive(true);
-            Time.timeScale = 0.0f;
-
-            Cursor.lockState = CursorLockMode.None;
-            Cursor.visible = true;
+            Pause();
         }
+    }
+
+    private void OnApplicationFocus(bool focus)
+    {
+        if (!focus)
+        {
+            Pause();
+        }
+    }
+
+    public void Pause()
+    {
+        pauseScreen.SetActive(true);
+        Time.timeScale = 0.0f;
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     public void Resume()

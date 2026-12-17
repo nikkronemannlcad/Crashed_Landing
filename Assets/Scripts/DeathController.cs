@@ -21,6 +21,8 @@ public class DeathController : MonoBehaviour
     {
         if (phs.playerHitPoints <= 0) //when you lose
         {
+            GameManager.instance.firstShipPart = false;
+            GameManager.instance.secondShipPart = false;
             Debug.Log("playerlost");
             loseScreen.SetActive(true);
             Time.timeScale = 0.0f;
