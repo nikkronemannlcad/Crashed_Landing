@@ -7,14 +7,17 @@ public class PauseController : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && isActive != true)
+        if (Input.GetKeyDown(KeyCode.Escape))
         {
-            Pause();
+            if (!isActive)
+            {
+                Pause();
+            } else
+            {
+                Resume();
+            }
         }
-        if (Input.GetKeyDown(KeyCode.Escape) && isActive == true)
-        {
-            Resume();
-        }
+        
     }
 
     private void OnApplicationFocus(bool focus)
@@ -37,6 +40,7 @@ public class PauseController : MonoBehaviour
 
     public void Resume()
     {
+        isActive = false;
         pauseScreen.SetActive(false);
         Time.timeScale = 1f;
         Debug.Log("Retry Button Pressed");

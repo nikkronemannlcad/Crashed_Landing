@@ -2416,7 +2416,7 @@ MonoBehaviour:
   sideMoveSpeed: 5.5
   jumpHeight: 5
   gravity: -20
-  mouseSense: 150
+  mouseSense: 300
   phs: {fileID: 7548612378010536435}
 --- !u!114 &8338551170415893210
 MonoBehaviour:

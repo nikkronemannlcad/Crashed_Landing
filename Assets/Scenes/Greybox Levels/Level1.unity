@@ -4620,6 +4620,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1603047243360891194, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1647570283220576440, guid: da35221b7f9ddf24f9f277c389d0dd84, type: 3}
       propertyPath: m_SizeDelta.x
       value: 124.4917
@@ -5590,6 +5594,10 @@ PrefabInstance:
     - target: {fileID: 8142296662504940670, guid: f9e03811b0422ba48b4c71d63d6e7acb, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8864409394331205725, guid: f9e03811b0422ba48b4c71d63d6e7acb, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8980889738420172341, guid: f9e03811b0422ba48b4c71d63d6e7acb, type: 3}
       propertyPath: m_Name
@@ -21565,6 +21573,7 @@ SceneRoots:
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 1213806471}
+  - {fileID: 517421462}
   - {fileID: 578616352}
   - {fileID: 826339648}
   - {fileID: 1427653133}
@@ -21578,7 +21587,6 @@ SceneRoots:
   - {fileID: 346816388}
   - {fileID: 1171054327}
   - {fileID: 1183674116}
-  - {fileID: 517421462}
   - {fileID: 1419617965}
   - {fileID: 1506119425}
   - {fileID: 1413134170}
