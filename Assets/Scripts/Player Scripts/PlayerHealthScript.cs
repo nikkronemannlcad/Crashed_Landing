@@ -15,7 +15,7 @@ public class PlayerHealthScript : MonoBehaviour
     [SerializeField] private Sprite HeartEmpty;
 
     private float iFrames = 0f;
-    [SerializeField] private float IframeDur = 3f;
+    [SerializeField] private float IframeDur = 1.25f;
 
     private void Start()
     {
